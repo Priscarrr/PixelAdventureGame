@@ -1,0 +1,4 @@
+repository "Project game 2025-01-15_17-02-51/Project game@1375670224753@cloud"
+  path "/"
+    br "/main"
+    co "/main"
